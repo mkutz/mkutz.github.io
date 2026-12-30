@@ -3,6 +3,14 @@ export const tourData = [
     year: 2027,
     events: [
       {
+        date: "2027-09-03…04",
+        occasion: "QS Barcamp",
+        occasionUrl: "https://qs-barcamp.de/",
+        content: [{ title: "Wie man Qualität (nicht) misst", anchor: "measure-quality-talk", keynote: true }],
+        location: "oose.campus, Hamburg-Altona",
+        locationUrl: "https://maps.app.goo.gl/r5HRtSGnvNwsVYbR7",
+      },
+      {
         date: "2027-02-02…05",
         occasion: "OOP",
         occasionUrl: "https://www.oop-konferenz.de/de/programm/speaker/sprecherdetails/michael-kutz-1",
